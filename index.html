@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Previsão do Tempo</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Digite uma cidade...">
+            <button id="search-btn">Buscar</button>
+        </div>
+
+        <div id="weather-container" class="hidden">
+            <div id="current-weather">
+                <h2 id="city-name"></h2>
+                <img id="weather-icon" src="" alt="Ícone do Tempo">
+                <p id="temperature"></p>
+                <p id="description"></p>
+            </div>
+
+            <div id="forecast">
+                <h3>Previsão para os Próximos 5 Dias</h3>
+                <div id="forecast-cards">
+                    </div>
+            </div>
+        </div>
+        
+        <div id="error-message" class="hidden">
+            <p>Cidade não encontrada. Por favor, tente novamente.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
